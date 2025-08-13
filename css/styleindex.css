@@ -1,0 +1,269 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* header */
+
+.header-logo img {
+    width: 40%;
+    height: 130px;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.header-search {
+    margin-top: 110px;
+    margin-left: -30px;
+}
+
+.header-search input {
+    height: 40px;
+}
+
+.header-feedback {
+    margin-top: 95px;
+    margin-left: 15px;
+}
+
+/* menu */
+
+.menu ul {
+    margin-left: 310px;
+}
+
+/* title */
+
+.title {
+    text-align: center;
+    color: #0EC0C3;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* content 1 */
+
+.content-1-title p {
+    font-size: 22px;
+    text-align: justify;
+    width: 97%;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+.content-1-detail {
+    margin-left: 50px;
+}
+
+.content-1-img-left img {
+    width: 100%;
+}
+
+.content-1-img-right img {
+    width: 60%;
+    margin-left: 50px;
+}
+
+/* content 2 */
+
+.content-2-left img {
+    width: 80%;
+    margin-left: 70px;
+}
+
+.content-2-right h3 {
+    color: orange;
+}
+
+.content-2-right p {
+    text-align: justify;
+    width: 95%;
+    line-height: 26px;
+    font-size: 18px;
+}
+
+/* content 3 */
+
+.content-3-detail {
+    margin-left: 30px;
+}
+
+.content-3-left-box img {
+    width: 85%;
+    margin-left: 10px;
+}
+
+.content-3-left-box h3 {
+    color: orange;
+    text-align: center;
+    width: 98%;
+}
+
+.content-3-left-box p {
+    width: 92%;
+    font-size: 15px;
+    text-align: justify;
+    line-height: 26px;
+}
+
+.content-3-left-box h4 {
+    color: red;
+}
+
+.content-3-right-box img {
+    width: 85%;
+    margin-left: 10px;
+}
+
+.content-3-right-box h3 {
+    color: orange;
+    text-align: center;
+    width: 98%;
+}
+
+.content-3-right-box p {
+    width: 92%;
+    font-size: 15px;
+    text-align: justify;
+    line-height: 26px;
+}
+
+.content-3-right-box h4 {
+    color: red;
+}
+
+/* footer */
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #0EC0C3;
+    margin-top: 20px;
+    color: white;
+}
+
+@media screen and (max-width: 767.98px) {
+    .header-logo img {
+        width: 40%;
+        height: 200px;
+        margin-left: 235px;
+        margin-bottom: -94px;
+    }
+
+    .header-search {
+        margin-top: 110px;
+        margin-left: 14px;
+    }
+
+    .header-search input {
+        height: 50px;
+    }
+
+    .header-feedback h3 {
+        font-size: 24px;
+        margin-top: -78px;
+        text-align: center;
+    }
+
+    .menu {
+        width: 103%;
+    }
+
+    .title {
+        text-align: center;
+        color: #0EC0C3;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        font-size: 64px;
+    }
+
+    .content-1-title p {
+        font-size: 36px;
+        text-align: justify;
+        width: 97%;
+        margin-left: 10px;
+        margin-bottom: 10px;
+    }
+
+    .content-1-img-left img {
+        width: 110%;
+        margin-left: -60px;
+    }
+
+    .content-1-img-right img {
+        width: 60%;
+        margin-left: 110px;
+    }
+
+    .content-2-left img {
+        width: 80%;
+        margin-left: 35px;
+    }
+
+    .content-2-right h3 {
+        color: orange;
+        font-size: 50px;
+    }
+
+    .content-2-right p {
+        text-align: justify;
+        width: 95%;
+        font-size: 31px;
+        margin-left: 15px;
+        line-height: 45px;
+    }
+
+    .content-3-left-box img {
+        width: 85%;
+        margin-left: 45px;
+        height: 700px;
+    }
+
+    .content-3-left-box h3 {
+        color: orange;
+        text-align: center;
+        width: 98%;
+        font-size: 52px;
+    }
+
+    .content-3-left-box p {
+        width: 92%;
+        font-size: 34px;
+        text-align: justify;
+        line-height: 48px;
+    }
+
+    .content-3-left-box h4 {
+        color: red;
+        font-size: 34px;
+    }
+
+    .content-3-right-box h3 {
+        color: orange;
+        text-align: center;
+        width: 98%;
+        font-size: 52px;
+    }
+
+    .content-3-right-box p {
+        width: 92%;
+        font-size: 34px;
+        text-align: justify;
+        line-height: 48px;
+    }
+
+    .content-3-right-box h4 {
+        color: red;
+        font-size: 34px;
+    }
+
+    .footer{
+        font-size: 25px;
+    }
+
+    .footer h5{
+        font-size: 25px;
+    }
+}
